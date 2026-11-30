@@ -27,6 +27,8 @@ https://github.com/user-attachments/assets/fda94817-cdbb-479a-a798-8ff066f2e6bc
   </p>
 </div>
 
+> Onderdeel van de projectpagina [Sectorale informatievoorziening](https://github.com/cedanl/sectorale-informatievoorziening).
+
 <details>
   <summary>Inhoudsopgave</summary>
   <ol>
